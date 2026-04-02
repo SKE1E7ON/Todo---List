@@ -1,0 +1,30 @@
+@use '../../app/styles/index.scss' as *;
+@use '../../app/styles/breakpoints.scss' as breakpoints;
+
+.deleteModal {
+  margin: 0 auto;
+  max-width: 300px;
+  padding: 40px 30px;
+  
+  p {
+    font-size: 20px;
+    font-weight: 600;
+    color: $black;
+    line-height: 1.5;
+    text-align: center;
+    margin: 0;
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+@include breakpoints.devices(sm) {
+  .deleteModal {
+    padding: 30px 20px;
+  }
+}
